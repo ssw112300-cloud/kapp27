@@ -50,3 +50,5 @@
 @media(min-width:900px){#t27 .t2-ft{justify-content:center}#t27 .t2-ft button{flex:0 0 190px}#t27 .t2-ft .t2-z{flex:0 0 64px}}
 @media(max-height:430px){.t2-top{padding:4px 10px;padding-top:max(4px,env(safe-area-inset-top))}#t27 .t2-top button{min-height:38px}.t2-ti{display:flex;align-items:baseline;justify-content:center;gap:10px}.t2-ti small{font-size:15px}.t2-ft{padding:4px 10px;padding-bottom:max(4px,env(safe-area-inset-bottom))}#t27 .t2-ft button{min-height:40px;font-size:18px}}
 #t27 .t2-home input::placeholder{font-weight:500;color:#5d6a72}
+#t27 .t2-ld0{top:38%;left:16px;right:16px;pointer-events:none}#t27 .t2-ld0 button{pointer-events:auto}
+.t2-no{color:#b3261e;font-weight:700}
