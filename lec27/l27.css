@@ -166,3 +166,8 @@
 @media(min-width:900px){#l27{--fs:24px}.l7-stage{padding:calc(22px*var(--u)) calc(20px*var(--u)) calc(34px*var(--u))}.l7-bar{grid-template-columns:calc(180px*var(--u)) calc(280px*var(--u)) calc(180px*var(--u));justify-content:center}.l7-pics img{max-height:calc(330px*var(--u))}.l7-ops.l7-fig{grid-template-columns:repeat(3,minmax(0,1fr))}.l7-ops.l7-fig img{height:calc(180px*var(--u))}.l7-pair{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:calc(14px*var(--u))}}
 @media(max-width:350px){#l27 .l7-tb{padding:0 calc(8px*var(--u));font-size:calc(15.5px*var(--u))}.l7-where{font-size:calc(15.5px*var(--u))}}
 @media(prefers-reduced-motion:reduce){.l7-op path{animation:none;stroke-dashoffset:0}#l27.l7-play .l7-ln,.l7-prog i{transition:none}}
+
+/* 지난 강의 떠올리기 */
+.l7-rvh{background:#fff3b8;border-left:calc(7px*var(--u)) solid #e0a800;padding:calc(11px*var(--u)) calc(14px*var(--u));margin-bottom:calc(12px*var(--u));line-height:1.45}
+.l7-rvh strong{display:block;font-weight:800;font-size:1.08em}
+.l7-rvh span{font-size:.92em}
